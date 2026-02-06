@@ -1,40 +1,26 @@
-# gradle
-
+cat > .gitignore <<'EOF'
+# Gradle
 .gradle/
 build/
 out/
-classes/
 
-# eclipse
-
-*.launch
-
-# idea
-
+# IDE
 .idea/
 *.iml
-*.ipr
-*.iws
-
-# vscode
-
-.settings/
 .vscode/
-bin/
-.classpath
-.project
 
-# macos
-
-*.DS_Store
-
-# fabric
-
+# Runtime / dev server
 run/
+logs/
+crash-reports/
+world/
 
-# java
+# OS junk
+.DS_Store
+Thumbs.db
 
-hs_err_*.log
-replay_*.log
-*.hprof
-*.jfr
+# Secrets (just in case)
+*.env
+*.key
+*.token
+EOF
